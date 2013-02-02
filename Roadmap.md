@@ -4,7 +4,7 @@ This is a tentative roadmap or wish list with no specific dates attached yet sho
 
 * [v4.0.0 milestone](https://github.com/SOCI/soci/issues?milestone=1)
 * Create v4.0.0-bugfix maintenance branch.
-* Buried headers - install SOCI headers in a dedicated subdirectory ```{includedir}/soci```, similarly to [Boost](http://boost.org) headers - [#25](https://github.com/SOCI/soci/issues/25)
+* [#25](https://github.com/SOCI/soci/issues/25) - Buried headers - install SOCI headers in a dedicated subdirectory ```{includedir}/soci```, similarly to [Boost](http://boost.org) headers.
 
 ## Version 3.2.0 (next)
 
