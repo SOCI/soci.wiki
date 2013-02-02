@@ -14,6 +14,10 @@ This is a tentative roadmap or wish list with no specific dates attached yet sho
 * Add BINARY data transfer support
   * Critical if we would like to support features like raster and geometry data available in most DBMS.
 * New unit tests: modular. maintainable  implementation presumably based on one of popular frameworks like big fully-featured (Boost.UTF, googletest) or lightweight ([C++ TUT](http://tut-framework.sourceforge.net/))
+* New backend for Microsoft SQL Server (native, not based on ODBC)
+* New backend for DB2.
+* [NoSQL](http://en.wikipedia.org/wiki/NoSQL) support?
+  * New backend for [Apache CouchDB](http://couchdb.apache.org/)
 
 ## Version 3.2.0 (next)
 
