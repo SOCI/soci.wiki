@@ -3,7 +3,7 @@ This is a tentative roadmap or wish list with no specific dates attached yet sho
 ## Version 4.0.0 (future)
 
 * [v4.0.0 milestone](https://github.com/SOCI/soci/issues?milestone=1)
-* Create v4.0.0-bugfix maintenance branch.
+* [#18](https://github.com/SOCI/soci/issues/18) - create v4.0.0-bugfix maintenance branch.
 * Documentation:
   * Maintain and host for each release separately (old docs for SOCI 3.x.y, new docs for SOCI 4.0.0, etc.)
   * Use simple unobtrusive plain-text format: Markdown, reStructured-Text, [Boost QuickBook](www.boost.org/tools/quickbook/index.html).
@@ -22,7 +22,7 @@ This is a tentative roadmap or wish list with no specific dates attached yet sho
 ## Version 3.2.0 (next)
 
 * [v3.2.0 milestone](https://github.com/SOCI/soci/issues?milestone=3)
-* Create v3.2.0-bugfix maintenance branch.
+* [#18](https://github.com/SOCI/soci/issues/18) - create v3.2.0-bugfix maintenance branch.
 
 ## Version 3.1.0 (current)
 
