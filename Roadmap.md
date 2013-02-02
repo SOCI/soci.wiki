@@ -4,7 +4,16 @@ This is a tentative roadmap or wish list with no specific dates attached yet sho
 
 * [v4.0.0 milestone](https://github.com/SOCI/soci/issues?milestone=1)
 * Create v4.0.0-bugfix maintenance branch.
+* Documentation:
+  * Maintain and host for each release separately (old docs for SOCI 3.x.y, new docs for SOCI 4.0.0, etc.)
+  * Use simple unobtrusive plain-text format: Markdown, reStructured-Text, [Boost QuickBook](www.boost.org/tools/quickbook/index.html).
+  * Generate end-user documentation in various HTML and other formats: [Sphinx](http://sphinx-doc.org/) or [Boost QuickBook](www.boost.org/tools/quickbook/index.html).
 * [#25](https://github.com/SOCI/soci/issues/25) - Buried headers - install SOCI headers in a dedicated subdirectory ```{includedir}/soci```, similarly to [Boost](http://boost.org) headers.
+* Add BOOLEAN data type support.
+* Add NUMERIC/DECIMAL data type support.
+* Add BINARY data transfer support
+  * Critical if we would like to support features like raster and geometry data available in most DBMS.
+* New unit tests: modular. maintainable  implementation presumably based on one of popular frameworks like big fully-featured (Boost.UTF, googletest) or lightweight ([C++ TUT](http://tut-framework.sourceforge.net/))
 
 ## Version 3.2.0 (next)
 
