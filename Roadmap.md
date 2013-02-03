@@ -1,5 +1,10 @@
 This is a tentative roadmap or wish list with no specific dates attached yet shown below. For detailed roadmap discussion and agreed tasks assigned to future releases, refer to the [Issues Milestones](https://github.com/SOCI/soci/issues/milestones).
 
+## Future
+
+* Migration to C++11
+** Implies SOCI would be no longer backward compatible with C++03 or previous versions.
+
 ## Version 4.0.0 (future)
 
 * [v4.0.0 milestone](https://github.com/SOCI/soci/issues?milestone=1)
