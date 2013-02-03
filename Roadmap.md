@@ -4,6 +4,7 @@ This is a tentative roadmap or wish list with no specific dates attached yet sho
 
 * Migration to C++11
   * Implies SOCI would be no longer backward compatible with C++03 or previous versions.
+* New API for DDL operations to provide unified way to ```CREATE```, ```DROP``` and ```ALTER``` database objects.
 
 ## Version 4.0.0 (future)
 
@@ -17,7 +18,7 @@ This is a tentative roadmap or wish list with no specific dates attached yet sho
 * Add BOOLEAN data type support.
 * Add NUMERIC/DECIMAL data type support.
 * Add BINARY data transfer support
-  * Critical if we would like to support features like raster and geometry data available in most DBMS.
+  * Critical if we would like to support features like (geometry, raster or point cloud data types) and geometry data available in most DBMS.
 * New unit tests: modular. maintainable  implementation presumably based on one of popular frameworks like big fully-featured (Boost.UTF, googletest) or lightweight ([C++ TUT](http://tut-framework.sourceforge.net/) or [CATCH](https://github.com/philsquared/Catch))
 * New backend for Microsoft SQL Server (native, not based on ODBC)
 * New backend for DB2.
