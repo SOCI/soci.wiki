@@ -15,6 +15,7 @@ This is a tentative roadmap or wish list with no specific dates attached yet sho
   * Use simple unobtrusive plain-text format: Markdown, reStructured-Text, [Boost QuickBook](www.boost.org/tools/quickbook/index.html).
   * Generate end-user documentation in various HTML and other formats: [Sphinx](http://sphinx-doc.org/) or [Boost QuickBook](www.boost.org/tools/quickbook/index.html).
 * [#25](https://github.com/SOCI/soci/issues/25) - Buried headers - install SOCI headers in a dedicated subdirectory ```{includedir}/soci```, similarly to [Boost](http://boost.org) headers.
+* [#51](https://github.com/SOCI/soci/issues/51) - Throw on truncation if no indicator if provided instead of silently ignoring it, virtually guaranteeing bugs in the code.
 * Add BOOLEAN data type support.
 * Add NUMERIC/DECIMAL data type support.
 * Add BINARY data transfer support
