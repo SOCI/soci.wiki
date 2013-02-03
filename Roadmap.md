@@ -3,7 +3,7 @@ This is a tentative roadmap or wish list with no specific dates attached yet sho
 ## Future
 
 * Migration to C++11
-** Implies SOCI would be no longer backward compatible with C++03 or previous versions.
+  * Implies SOCI would be no longer backward compatible with C++03 or previous versions.
 
 ## Version 4.0.0 (future)
 
