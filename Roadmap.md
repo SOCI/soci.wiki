@@ -22,7 +22,8 @@ This is a tentative roadmap or wish list with no specific dates attached yet sho
 * Documentation:
   * Maintain and host for each release separately (old docs for SOCI 3.x.y, new docs for SOCI 4.0.0, etc.)
   * Use simple unobtrusive plain-text format: Markdown, reStructured-Text, [Boost QuickBook](www.boost.org/tools/quickbook/index.html).
-  * Generate end-user documentation in various HTML and other formats: [Sphinx](http://sphinx-doc.org/) or [Boost QuickBook](www.boost.org/tools/quickbook/index.html).
+  * Generate end-user documentation in various HTML and other formats: [Sphinx](http://sphinx-doc.org/) or [Boost QuickBook](www.boost.org/tools/quickbook/index.html)
+  * The LLVM thread on [Moving to Sphinx for LLVM and friends documentation](http://lists.cs.uiuc.edu/pipermail/llvmdev/2010-August/thread.html) gives very good insights on QuickBook vs Sphinx, and why it's worth to make producing docs easy!
 * Add BOOLEAN data type support.
 * Add NUMERIC/DECIMAL data type support.
 * Add BINARY data transfer support
