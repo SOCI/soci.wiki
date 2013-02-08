@@ -1,5 +1,5 @@
-Section Title
-=============
+Section Title (this line won't be rendered)
+===========================================
 The Common Denominator
 ======================
 
