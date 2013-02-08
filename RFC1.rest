@@ -1,8 +1,7 @@
 
-
 Section Title
 =============
-The Common Denominator
+Complete support for C++ integer types
 ======================
 
 Subsection Subtitle
