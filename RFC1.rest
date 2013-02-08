@@ -1,3 +1,13 @@
+Section Title
+=============
+The Common Denominator
+======================
+
+Subsection Subtitle
+-------------------
+Titles and Section headers
+--------------------------
+
 Complete support for C++ integer types
 
 
