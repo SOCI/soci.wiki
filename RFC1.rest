@@ -1,7 +1,8 @@
+<this line will not rendered>
+-------------------
 
-======================
 Complete support for C++ integer types
-======================
+=======================================
 
 Subsection Subtitle
 -------------------
