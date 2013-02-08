@@ -1,0 +1,10 @@
+# Complete support for C++ integer types
+
+TODO
+
+======== ======== ========
+C++      ANSI SQL MySQL
+======== ======== ========
+int8_t  
+uint8_t
+======== ======== ========
