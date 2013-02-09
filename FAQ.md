@@ -4,7 +4,7 @@ This page lists Frequently Asked Questions about SOCI project. Feel free to cont
 
 SOCI is a database access library written in C++.
 
-Originally developed by [Maciej Sobczak](http://www.msobczak.com/) as **Simple Oracle Call Interface** (SOCI), as a C++ friendly alternative to [OCI][oci].
+Originally developed by [Maciej Sobczak](http://www.msobczak.com/) as **Simple Oracle Call Interface** (SOCI), as a C++ friendly alternative to [OCI][oci] interface in Oracle.
 
 Later, several new database backends have been developed for SOCI, thus the long name has lost its practicality. Currently, if you like, SOCI may stand for _Simple Open (Database) Call Interface_ or something similar.
 
