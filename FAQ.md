@@ -14,6 +14,18 @@ You can find all available database backends implemented for SOCI in the [src/ba
 
 The current list of supported database backends included in officially released of SOCI versions is given in the [documentation][socisf].
 
+## What compilers are supported?
+
+Generally, any fairly recent C++ compilers should be able to compile SOCI sources.
+
+We don't have any means to test SOCI against every compiler in every version available. We do our best to keep SOCI tested with the following compilers:
+
+* GCC 4.x on Linux
+* Visual C++ from Visual Studio 2010 and Visual Studio 2012 on Windows.
+* clang on OSX and Linux
+
+If anyone has compiled SOCI using MinGW, please feel free to add the details above.
+
 # Firebird
 
 _TODO_
