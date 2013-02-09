@@ -14,6 +14,30 @@ You can find all available database backends implemented for SOCI in the [src/ba
 
 The current list of supported database backends included in officially released of SOCI versions is given in the [documentation][socisf].
 
+# Firebird
+
+_TODO_
+
+# MySQL
+
+_TODO_
+
+# MySQL
+
+_TODO_
+
+# ODBC
+
+_TODO_
+
+# Oracle
+
+_TODO_
+
+# PostgreSQL
+
+_TODO_
+
 [master]:https://github.com/SOCI/soci/tree/master/
 [socisf]:http://soci.sourceforge.net/
 [oci]:http://www.oracle.com/technetwork/database/features/oci/index.html
