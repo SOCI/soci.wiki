@@ -34,7 +34,7 @@ _TODO_
 
 ## MySQL 5.6 client libraries for Visual Studio
 
-The [http://www.mysql.com/downloads/installer/ MySQL 5.6 for Windows] installer, by default, installs both 32-bit and 64-bit binaries. So, the files are spread across two locations: 32-bit components in ```C:\Program Files (x86)\MySQL``` and  64-bit components in ```C:\Program Files\MySQL\```.
+The [MySQL 5.6 for Windows](http://www.mysql.com/downloads/installer/) installer, by default, installs both 32-bit and 64-bit binaries. So, the files are spread across two locations: 32-bit components in ```C:\Program Files (x86)\MySQL``` and  64-bit components in ```C:\Program Files\MySQL\```.
 
 Strangely, only 64-bit binaries of ```libmysql.{lib|dll}``` and ```mysqlclient.lib`` libraries are installed, in ```C:\Program Files\MySQL\MySQL Server 5.6\lib```. No equivalent binaries for 32-bit platform seems to be provided with the main MySQL installer.
 
