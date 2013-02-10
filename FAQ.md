@@ -1,4 +1,4 @@
-This page lists Frequently Asked Questions about SOCI project. Feel free to contribute new question or both question and answer by adding a new section below.
+This page lists Frequently Asked Questions about SOCI project. Feel free to contribute new question or both question and answer by adding a new section below. It is always a good idea to also refer to [documentation][socis] for details.
 
 ## What is SOCI?
 
@@ -28,9 +28,13 @@ If anyone has compiled SOCI using MinGW, please feel free to add the details abo
 
 ## Where are binary packages?
 
-There are no official SOCI binary packages provided to [download][socid] from SourceForge. Although, maintainers of many Linux distributions already provide packages.
+There are no official SOCI binary packages provided to [download][socid] from SourceForge. Although, maintainers of many Linux distributions and MacPorts for Mac OS X already provide packages.
 
-There is [SOCI/soci-pkg][socip] repository dedicated to package configurations. Anyone who would like to contribute or maintain SOCI packages can get commit access, so please [get in touch][sociu].
+There is [SOCI/soci-pkg][socip] repository dedicated to package configurations. Anyone who would like to contribute or maintain SOCI packages can get commit access, so please [get in touch][sociu]. 
+
+## Is Boost required?
+
+Integration with [Boost C++ Libraries][boost] is optional and is not yet enabled in build configurations by default. The integration offers support for variety of Boost data types, for example ```boost::optional```, ```boost::tuple```, ```boost::fusion```.
 
 # Firebird
 
@@ -67,4 +71,5 @@ _TODO_
 [socis]:http://soci.sourceforge.net/
 [socid]:http://sourceforge.net/projects/soci/files/
 [sociu]:https://lists.sourceforge.net/lists/listinfo/soci-users
+[boost]:http://www.boost.org
 [oci]:http://www.oracle.com/technetwork/database/features/oci/index.html
