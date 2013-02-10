@@ -28,7 +28,7 @@ If anyone has compiled SOCI using MinGW, please feel free to add the details abo
 
 ## Where are binary packages?
 
-There are no official SOCI binary packages provided to [download][[socid] from SourceForge. Although, maintainers of many Linux distributions already provide packages.
+There are no official SOCI binary packages provided to [download][socid] from SourceForge. Although, maintainers of many Linux distributions already provide packages.
 
 There is [SOCI/soci-pkg][socip] repository dedicated to package configurations. Anyone who would like to contribute or maintain SOCI packages can get commit access, so please [get in touch][sociu].
 
