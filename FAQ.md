@@ -12,7 +12,7 @@ Later, several new database backends have been developed for SOCI, thus the long
 
 You can find all available database backends implemented for SOCI in the [src/backends][master] directory of the source tree, where each subdirectory is named after a database.
 
-The current list of supported database backends included in officially released of SOCI versions is given in the [documentation][socisf].
+The current list of supported database backends included in officially released of SOCI versions is given in the [documentation][socis].
 
 ## What compilers are supported?
 
@@ -25,6 +25,12 @@ We don't have any means to test SOCI against every compiler in every version ava
 * clang on OSX and Linux
 
 If anyone has compiled SOCI using MinGW, please feel free to add the details above.
+
+## Where are binary packages?
+
+There are no official SOCI binary packages provided to [download][[socid] from SourceForge. Although, maintainers of many Linux distributions already provide packages.
+
+There is [SOCI/soci-pkg][socip] repository dedicated to package configurations. Anyone who would like to contribute or maintain SOCI packages can get commit access, so please [get in touch][sociu].
 
 # Firebird
 
@@ -57,5 +63,8 @@ _TODO_
 _TODO_
 
 [master]:https://github.com/SOCI/soci/tree/master/
-[socisf]:http://soci.sourceforge.net/
+[socip]:https://github.com/SOCI/soci-pkg
+[socis]:http://soci.sourceforge.net/
+[socid]:http://sourceforge.net/projects/soci/files/
+[sociu]:https://lists.sourceforge.net/lists/listinfo/soci-users
 [oci]:http://www.oracle.com/technetwork/database/features/oci/index.html
