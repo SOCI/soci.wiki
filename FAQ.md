@@ -46,7 +46,7 @@ _TODO_
 
 The [MySQL 5.6 for Windows](http://www.mysql.com/downloads/installer/) installer, by default, installs both 32-bit and 64-bit binaries. So, the files are spread across two locations: 32-bit components in ```C:\Program Files (x86)\MySQL``` and  64-bit components in ```C:\Program Files\MySQL\```.
 
-Strangely, only 64-bit binaries of ```libmysql.{lib|dll}``` and ```mysqlclient.lib``` libraries are installed, in ```C:\Program Files\MySQL\MySQL Server 5.6\lib```. No equivalent binaries for 32-bit platform seems to be provided with the main MySQL installer.
+Strangely, only 64-bit binaries of ```libmysql.{lib|dll}``` and ```mysqlclient.lib``` libraries are installed, in ```C:\Program Files\MySQL\MySQL Server 5.6\lib```. No equivalent binaries for 32-bit platform seems to be provided with the main MySQL installer. (Does the new combined installer of MySQL 5.6.10+ allow to choose between the architectures?)
 
 The 32-bit libraries are provided by separate installer of [MySQL Connector/C](http://www.mysql.com/downloads/connector/). Note, the separate installer of the Connector is provided for both, 32-bit and 64-bit architectures, so choose and download the 32-bit version only.
 
