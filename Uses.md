@@ -5,6 +5,6 @@ Feel free to add a new item to the list below with name of the **software**, nam
 * [MyApp](http://myapp.org/) - an awesome To-Do list manager by MyCompany
 ```
 
-## Who is using SOCI?
+## Who uses SOCI?
 
 * [Boost.Geometry](http://www.boost.org/libs/geometry/) - examples on storing geometry data in PostgreSQL+[PostGIS](http://postgis.org/) database.
