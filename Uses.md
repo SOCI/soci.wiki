@@ -7,4 +7,4 @@ Feel free to add a new item to the list below with name of the **software**, nam
 
 ## Who is using SOCI?
 
-* [Boost.Geometry](http://www.boost.org/libs/geometry/) - examples on storing geometry data in PostgreSQL+[PostGIS](http://postgis.org/)database.
+* [Boost.Geometry](http://www.boost.org/libs/geometry/) - examples on storing geometry data in PostgreSQL+[PostGIS](http://postgis.org/) database.
