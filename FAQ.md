@@ -52,7 +52,11 @@ The 32-bit libraries are provided by separate installer of [MySQL Connector/C](h
 
 # ODBC
 
-_TODO_
+## How to avoid ODBC 32-bit and 64-bit confusion?
+
+If you use SOCI libraries built for 32-bit architecture, you need to install and configure 32-bit ODBC driver for the database backend you aim to connect with. For 64-bit SOCI, you need 64-bit ODBC drivers.
+
+For example, one may choose to run MySQL 5.6 (64-bit) on Windows 7 or 8 (64-bit) and built SOCI core and ODBC backend binaries using Visual Studio 2010 or 2012 for **32-bit** architecture. In order to connect with the MySQL server using SOCI backend for ODBC, it is necessary to install [MySQL Connector/ODBC](http://dev.mysql.com/downloads/connector/odbc/) **(32-bit)** and configure DSN using _ODBC Data Source Administrator **(32-bit)**_: ```%windir%\SysWOW64\odbcad32.exe```. So, SOCI build and ODBC driver architectures must match.
 
 # Oracle
 
