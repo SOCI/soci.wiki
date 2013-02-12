@@ -14,6 +14,10 @@ You can find all available database backends implemented for SOCI in the [src/ba
 
 The current list of supported database backends included in officially released of SOCI versions is given in the [documentation][socis].
 
+## Who uses SOCI?
+
+See [[Uses]] page.
+
 ## What compilers are supported?
 
 Generally, any fairly recent C++ compilers should be able to compile SOCI sources.
