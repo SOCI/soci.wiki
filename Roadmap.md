@@ -25,7 +25,7 @@ This is a tentative roadmap or wish list with no specific dates attached yet sho
   * Generate end-user documentation in various HTML and other formats: [Sphinx](http://sphinx-doc.org/) or [Boost QuickBook](www.boost.org/tools/quickbook/index.html)
   * The LLVM thread on [Moving to Sphinx for LLVM and friends documentation](http://lists.cs.uiuc.edu/pipermail/llvmdev/2010-August/thread.html) gives very good insights on QuickBook vs Sphinx, and why it's worth to make producing docs easy!
 * Add BOOLEAN data type support.
-* Add NUMERIC/DECIMAL data type support.
+* Add NUMERIC/DECIMAL data type support (prototype for ```soci::numeric``` in [mloskot/postgresql](https://github.com/mloskot/workshop/tree/master/postgresql), alternative is [Boost.Multiprecision](http://www.boost.org/libs/multiprecision/))
 * Add BINARY data transfer support
   * Critical if we would like to support features like (geometry, raster or point cloud data types) and geometry data available in most DBMS.
 * New unit tests: modular. maintainable  implementation presumably based on one of popular frameworks like big fully-featured (Boost.UTF, googletest) or lightweight ([C++ TUT](http://tut-framework.sourceforge.net/) or [CATCH](https://github.com/philsquared/Catch))
