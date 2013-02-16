@@ -5,6 +5,6 @@ Feel free to add a new item to the list below with name of the **software**, nam
 ## Who uses SOCI?
 
 * [Boost.Geometry](http://www.boost.org/libs/geometry/) - examples on storing geometry data in PostgreSQL+[PostGIS](http://postgis.org/) database.
-* [gearbox](https://github.com/yahoo/gearbox) - Framework for asynchronous job dispatching by [Cory Bennett](https://github.com/coryb) at Yahoo!
+* [Gearbox](https://github.com/yahoo/gearbox) - framework for building scalable asynchronous REST services, by [Cory Bennett](https://github.com/coryb) at Yahoo!
 * [PDAL](https://github.com/PDAL/) - Point Data Abstraction Library translating and manipulating point cloud data formats
 * [YB.ORM](http://code.google.com/p/yb-orm/) - Object-relational mapper tool for C++ developed at Moscow State Open University
