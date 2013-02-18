@@ -19,9 +19,8 @@ RFC process has proved useful in many successful FOSS projects, regardless of si
 ## SOCI RFC Metadata
 
 * Author: name and e-mail
-* Version:
-  * ```Base```: SOCI version used as basis to develop submitted RFC.
-  * ```Target```: SOCI version for which adoption of submitted RFC is planned; RFC release version.
+* Date: data of completing and proposing
+* Version: version for which adoption of submitted RFC is planned
 * Status:
   * ```Proposed```: RFC is complete, and open for voting.
   * ```Development```: RFC is being written/revised/discussed.
