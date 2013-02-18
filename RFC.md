@@ -7,17 +7,14 @@ especially, those with potential of breaking backward compatibility in SOCI.
 
 ## SOCI RFC Rationale
 
+RFC is a simple yet useful procedure that helps to record source and rationale of important decisions regarding design and implementation of made on the course of SOCI development (_where things come from_). Such knowledge may be very important for new developers and maintainers in future.
 RFC is by no means supposed to work and feel like a straitjacket put on SOCI developers. RFC is not a requirement, but a recommendation. In fact, only few decisions would be made based on RFC.
 
-RFC is a simple yet useful procedure that helps to record source and rationale of important decisions regarding design and implementation of made on the course of SOCI development.
-
-RFC is a simple way to know _where things come from_. This knowledge may be very important for new developers and maintainers in future.
-
-To back the rationale up, RFC process has proved useful in many successful FOSS projects, regardless of size of their communities. For example, [GDAL](http://trac.osgeo.org/gdal/wiki/RfcList), [MapServer](http://mapserver.org/en/trunk/de/development/rfc/index.html), [FDO](http://trac.osgeo.org/fdo/wiki/FDORfcs).
+RFC process has proved useful in many successful FOSS projects, regardless of size of their communities. For example, [GDAL](http://trac.osgeo.org/gdal/wiki/RfcList), [MapServer](http://mapserver.org/en/trunk/de/development/rfc/index.html), [FDO](http://trac.osgeo.org/fdo/wiki/FDORfcs).
 
 ## SOCI RFC documents
 
-* RFC1 - Complete support for C++ integer types
+* [[RFC1]] - Complete support for C++ integer types
 
 ## SOCI RFC Metadata
 
