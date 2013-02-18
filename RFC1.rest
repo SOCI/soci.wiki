@@ -1,11 +1,20 @@
-Complete support for C++ integer types
+## Complete support for C++ integer types
 
+''TODO''
 
-TODO
-
-======== ======== ========
-C++      ANSI SQL MySQL
-======== ======== ========
+========= ========= ========= ========= ========= ========= =========== =========
+C++11     ANSI SQL  Firebird  ODBC      Oracle    MySQL     PostgreSQL  SQLite3
+========= ========= ========= ========= ========= ========= =========== =========
+**Exact-width integer types defined** <cstdint_>
+---------------------------------------------------------------------------------
 int8_t  
 uint8_t
-======== ======== ========
+int16_t  
+uint16_t
+int32_t  
+uint32_t
+int64_t  
+uint64_t
+========= ========= ========= ========= ========= ========= =========== =========
+
+.. _cstdint: http://en.cppreference.com/w/cpp/types/integer
