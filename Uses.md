@@ -7,6 +7,7 @@ Feel free to add a new item to the list below with name of the **software**, nam
 * [Boost.Geometry](http://www.boost.org/libs/geometry/) - examples on storing geometry data in PostgreSQL+[PostGIS](http://postgis.org/) database.
 * [CERN](http://www.inspirel.com/users.html) - _"CERN is also a user of the SOCI library, which serves as a database access layer in some of the control system components."_ - Maciej Sobczak (original authors of SOCI) at [Inspirel] (http://www.inspirel.com/users.html).
 * [Gearbox](https://github.com/yahoo/gearbox) - framework for building scalable asynchronous REST services, by [Cory Bennett](https://github.com/coryb) at Yahoo!
+* [LISA](https://github.com/irr/lisa) - is an interesting C++ example of a service provider based on asynchronous IO ([Boost.Asio](www.boost.org/libs/asio/)) and HTTP protocol, uses SOCI to access MySQL as persistence backend of a service priority-queue.
 * [OpenTrep](http://sourceforge.net/projects/opentrep/) - C++ API for accessing travel-focused data developed at [Amadeus](http://www.amadeus.com/) labs.
 * [PDAL](https://github.com/PDAL/) - Point Data Abstraction Library translating and manipulating point cloud data formats.
 * [SAGA-C++](http://saga-project.github.com/saga-cpp/) - C++ core implementation of the Simple API for Grid Applications by [SAGA Project](http://saga-project.github.com/) uses SOCI in several components to access MySQL, PostgreSQL and SQLite3.
