@@ -1,12 +1,15 @@
-## Complete support for C++ integer types
+Complete support for C++ integer types
+--------------------------------------
+* Author: Mateusz Loskot
+* Version: 4.0.0
+* Status: development
 
-''TODO''
+Exact-width integer types
+-------------------------
 
 ========= ========= ========= ========= ========= ========= =========== =========
 C++11     ANSI SQL  Firebird  ODBC      Oracle    MySQL     PostgreSQL  SQLite3
 ========= ========= ========= ========= ========= ========= =========== =========
-**Exact-width integer types defined** <cstdint_>
----------------------------------------------------------------------------------
 int8_t  
 uint8_t
 int16_t  
