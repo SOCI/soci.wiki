@@ -1,6 +1,7 @@
 Complete support for C++ integer types
 --------------------------------------
 * Author: Mateusz Loskot
+* Date: (not proposed yet)
 * Version: 4.0.0
 * Status: development
 
