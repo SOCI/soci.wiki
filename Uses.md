@@ -5,9 +5,10 @@ Feel free to add a new item to the list below with name of the **software**, nam
 ## Who uses SOCI?
 
 * [Boost.Geometry](http://www.boost.org/libs/geometry/) - examples on storing geometry data in PostgreSQL+[PostGIS](http://postgis.org/) database.
-* [CERN](http://www.inspirel.com/users.html) - _"CERN is also a user of the SOCI library, which serves as a database access layer in some of the control system components."_ - Maciej Sobczak (original authors of SOCI) at [Inspirel] (http://www.inspirel.com/users.html)
+* [CERN](http://www.inspirel.com/users.html) - _"CERN is also a user of the SOCI library, which serves as a database access layer in some of the control system components."_ - Maciej Sobczak (original authors of SOCI) at [Inspirel] (http://www.inspirel.com/users.html).
 * [Gearbox](https://github.com/yahoo/gearbox) - framework for building scalable asynchronous REST services, by [Cory Bennett](https://github.com/coryb) at Yahoo!
-* [PDAL](https://github.com/PDAL/) - Point Data Abstraction Library translating and manipulating point cloud data formats
-* [SatGate](http://satgate.net/) - SOCI _"is used as a part of a system, that controls satellite transmission site"_ - [Denis Chapligin](http://sourceforge.net/mailarchive/message.php?msg_id=26150853)
-* [YB.ORM](http://code.google.com/p/yb-orm/) - Object-relational mapper tool for C++ developed at Moscow State Open University
+* [PDAL](https://github.com/PDAL/) - Point Data Abstraction Library translating and manipulating point cloud data formats.
+* [SAGA-C++](http://saga-project.github.com/saga-cpp/) - C++ core implementation of the Simple API for Grid Applications by [SAGA Project](http://saga-project.github.com/) uses SOCI in several components to access MySQL, PostgreSQL and SQLite3.
+* [SatGate](http://satgate.net/) - SOCI _"is used as a part of a system, that controls satellite transmission site"_ - [Denis Chapligin](http://sourceforge.net/mailarchive/message.php?msg_id=26150853).
+* [YB.ORM](http://code.google.com/p/yb-orm/) - Object-relational mapper tool for C++ developed at Moscow State Open University.
 * [WebAppTools](https://code.google.com/p/webapptools/) - system for vulnerability analysis of web-applications and web-servers developed at [Positive Technologies Research Lab](http://blog.ptsecurity.com/). uses SOCI to access SQLite3 store.
