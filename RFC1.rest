@@ -6,10 +6,12 @@ Complete support for C++ integer types
 * Status: development
 
 Main purpose of this proposal is to:
+
 * clarify status of C++ integer types supported by ``use()`` and ``into()``
 * decide on what C++ integer types should be supported in SOCI 
 * propose implementation of type conversions
 * describe handling of boundary and corner cases, and any heuristics involved
+
 in order to provide required C++ integer types support for all database backends available in SOCI.
 
 
