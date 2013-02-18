@@ -18,12 +18,12 @@ RFC process has proved useful in many successful FOSS projects, regardless of si
 
 ## SOCI RFC Metadata
 
-Version:
-* ```Base```: SOCI version used as basis to develop submitted RFC.
-* ```Target```: SOCI version for which adoption of submitted RFC is planned; RFC release version.
-
-Status:
-* ```Proposed```: RFC is complete, and open for voting.
-* ```Development```: RFC is being written/revised/discussed.
-* ```Adopted```: RFC is approved (and presumably implemented)
-* ```Withdrawn```: RFC is unapproved, and not being pursued further.
+* Author: name and e-mail
+* Version:
+  * ```Base```: SOCI version used as basis to develop submitted RFC.
+  * ```Target```: SOCI version for which adoption of submitted RFC is planned; RFC release version.
+* Status:
+  * ```Proposed```: RFC is complete, and open for voting.
+  * ```Development```: RFC is being written/revised/discussed.
+  * ```Adopted```: RFC is approved (and presumably implemented)
+  * ```Withdrawn```: RFC is unapproved, and not being pursued further.
