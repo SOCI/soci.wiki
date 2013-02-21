@@ -1,9 +1,13 @@
-SOCI mailing list [soci-users](https://lists.sourceforge.net/lists/listinfo/soci-users) is the main channel to ask for help regarding use of SOCI library. There also is IRC channel **#soci** available on the **irc.freenode.net** network, but it is usually quiet.
+SOCI mailing list [soci-users](users) is the main channel to ask for help regarding use of SOCI library. There also is IRC channel **#soci** available on the **irc.freenode.net** network, but it is usually quiet.
 
 ##  Commercial Support
 
-Anyone who would like to offer commercial support to SOCI users, please, feel free to list yourself or your company below.
+There may be developers or companies willing to provide commercial support for SOCI users. Look at the list below or feel free to drop a message to [soci-users](users), there may be someone interested to take the job.
+
+Anyone who would like to offer commercial support to SOCI users, please, feel free to list yourself or your company below. 
 
 _Please note, members of [SOCI Team](https://github.com/organizations/SOCI) take **no responsibility** for the accuracy, reliability or completeness of the provided information._
 
 * ...
+
+[users]:https://lists.sourceforge.net/lists/listinfo/soci-users
