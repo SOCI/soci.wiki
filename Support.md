@@ -6,8 +6,8 @@ There may be developers or companies willing to provide commercial support for S
 
 Anyone who would like to offer commercial support to SOCI users, please, feel free to list yourself or your company below. 
 
-_Please note, members of [SOCI Team](https://github.com/organizations/SOCI) take **no responsibility** for the accuracy, reliability or completeness of the provided information._
+* [**Inspirel**](http://www.inspirel.com/) led by Maciej Sobczak, original author of SOCI library
 
-* [Inspirel](http://www.inspirel.com/) led by Maciej Sobczak, original author of SOCI library
+_Please note, members of [SOCI Team](https://github.com/organizations/SOCI) take **no responsibility** for the accuracy, reliability or completeness of the provided information._
 
 [users]:https://lists.sourceforge.net/lists/listinfo/soci-users
