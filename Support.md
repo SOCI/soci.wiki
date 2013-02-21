@@ -2,6 +2,8 @@ SOCI mailing list [soci-users](https://lists.sourceforge.net/lists/listinfo/soci
 
 ##  Commercial Support
 
-Anyone who would like to offer commercial support to SOCI users, please, feel free to list yourself or your company below. _Please note, members of [SOCI Team](https://github.com/organizations/SOCI) take **no responsibility** for the accuracy, reliability or completeness of the provided information._
+Anyone who would like to offer commercial support to SOCI users, please, feel free to list yourself or your company below.
+
+_Please note, members of [SOCI Team](https://github.com/organizations/SOCI) take **no responsibility** for the accuracy, reliability or completeness of the provided information._
 
 * ...
