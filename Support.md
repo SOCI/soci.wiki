@@ -2,7 +2,7 @@ SOCI mailing list [soci-users](users) is the main channel to ask for help regard
 
 ##  Commercial Support
 
-There may be developers or companies willing to provide commercial support for SOCI users. Look at the list below or feel free to drop a message to [soci-users](users), there may be someone interested to take the job.
+There may be developers or companies willing to provide commercial support for SOCI users. Look at the list below or **feel free to drop a message** to [soci-users](users), there may be someone interested to take the job.
 
 Anyone who would like to offer commercial support to SOCI users, please, feel free to list yourself or your company below. 
 
