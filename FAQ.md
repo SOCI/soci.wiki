@@ -68,7 +68,35 @@ _TODO_
 
 # PostgreSQL
 
-_TODO_
+## How to check version of PostgreSQL database server?
+
+Here is ``get_postgresql_version``` function copied from SOCI PostgreSQL tests:
+
+```
+typedef std::pair<int,int> server_version;
+server_version get_postgresql_version(soci::session& sql)
+{
+    std::string version;
+    std::pair<int,int> result;
+    sql << "select version()", into(version);
+    if (sscanf(version.c_str(),"PostgreSQL %i.%i", &result.first, &result.second) < 2)
+    {
+        throw std::runtime_error("Failed to retrieve PostgreSQL version number");
+    }
+    return result;
+}
+```
+
+It makes it versy easy to check the version:
+
+```
+soci::session sql(backEnd, connectString);
+server_version version = get_postgresql_version(sql);
+if (version >= server_version(9,2))
+{
+   // PostgreSQL 9.2 detected
+}
+```
 
 # SQLite3
 
