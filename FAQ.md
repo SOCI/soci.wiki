@@ -40,6 +40,10 @@ There is [SOCI/soci-pkg][socip] repository dedicated to package configurations. 
 
 Integration with [Boost C++ Libraries][boost] is optional and is not yet enabled in build configurations by default. The integration offers support for variety of Boost data types, for example ```boost::optional```, ```boost::tuple```, ```boost::fusion```.
 
+# DB2
+
+_TODO_
+
 # Firebird
 
 _TODO_
