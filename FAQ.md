@@ -68,7 +68,11 @@ For example, one may choose to run MySQL 5.6 (64-bit) on Windows 7 or 8 (64-bit)
 
 # Oracle
 
-_TODO_
+What Oracle client interface is used by SOCI?
+
+The Oracle backend uses [Oracle Call Interface (OCI)](http://www.oracle.com/technetwork/database/features/oci/index.html). OCI implementation is provided as part of [Oracle Database Instant Client](http://www.oracle.com/technetwork/database/features/instant-client/index-100365.html) package available for number of operating systems for free. 
+
+It is worth to check the [Instant Client FAQ](http://www.oracle.com/technetwork/database/features/oci/ic-faq-094177.html), especially to understand role of ```ORACLE_HOME``` environment variable for the Instant Client.
 
 # PostgreSQL
 
