@@ -20,6 +20,11 @@ Exact-width integer types
 
 * TODO: Decide on C++03 integer types support
 
+The following table presents mapping of C++ integer types to corresponding
+SQL types planned to implement in SOCI. If direct mapping is not possible,
+an appropriate conversion should be implemented, with careful explanation of
+how it handles edge cases, integer overflow and errors.
+
 ========= ========= ========= ========= ========= ========= =========== =========
 C++11     ANSI SQL  Firebird  ODBC      Oracle    MySQL     PostgreSQL  SQLite3
 ========= ========= ========= ========= ========= ========= =========== =========
@@ -32,5 +37,7 @@ uint32_t
 int64_t  
 uint64_t
 ========= ========= ========= ========= ========= ========= =========== =========
+
+
 
 .. _cstdint: http://en.cppreference.com/w/cpp/types/integer
