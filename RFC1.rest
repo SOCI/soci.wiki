@@ -18,6 +18,8 @@ in order to provide required C++ integer types support for all database backends
 Exact-width integer types
 -------------------------
 
+* TODO: Decide on C++03 integer types support
+
 ========= ========= ========= ========= ========= ========= =========== =========
 C++11     ANSI SQL  Firebird  ODBC      Oracle    MySQL     PostgreSQL  SQLite3
 ========= ========= ========= ========= ========= ========= =========== =========
