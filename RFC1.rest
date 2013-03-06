@@ -38,6 +38,9 @@ int64_t
 uint64_t
 ========= ========= ========= ========= ========= ========= =========== =========
 
+References
+----------
 
+* [What is status of integer types support?](http://sourceforge.net/mailarchive/message.php?msg_id=30443672) thread on soci-users
 
 .. _cstdint: http://en.cppreference.com/w/cpp/types/integer
