@@ -14,5 +14,5 @@ _TODO: style unification has been planned around version 4.0.0_
 * prefer good clear self-descriptive names, instead of short cryptic and obscure names
 * prefer explicit expression of your intention over implicit and obscure
 * if in doubt, look at the code in ```src/core```
-  * if still in doubt, look at source code of Boost or C++ Standard Library
+  * if still in doubt, look at source code of [Boost C++ Libraries](http://www.boost.org/)
   * if still in doubt, ask on the [mailing lists](https://sourceforge.net/p/soci/mailman/)
