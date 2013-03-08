@@ -11,7 +11,7 @@ _TODO: style unification has been planned around version 4.0.0_
 
 ## Guidelines
 
-* be consistent
+* **be consistent**
 * prefer good clear self-descriptive names, instead of short cryptic and obscure names
 * prefer explicit expression of your intention over implicit and obscure
 * if in doubt, look at the code of ```soci/src/core```
