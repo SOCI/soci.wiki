@@ -5,7 +5,7 @@ _TODO: style unification has been planned around version 4.0.0_
 * **use spaces** instead of tabs
 * try to keep at lines no longer than **80 characters**
 * **use lower-case names** and words separated with underscore for types, functions and objects
-* **use CamelCase names** for template parameters
+* **use CamelCase names** for template parameters (i.e. ```OutputIterator```, ```T```)
 * all private members should have **underscore suffix**
 * all code and comments should be written in **English**
 
