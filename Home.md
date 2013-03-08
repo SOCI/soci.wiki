@@ -1,5 +1,5 @@
 The official SOCI documentation is available at http://soci.sourceforge.net
-This Wiki is used for content that frequently changes and as documentation content incubator.
+This wiki is used to store content may frequently change and as a documentation content incubator.
 
 ## General
 
