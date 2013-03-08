@@ -4,7 +4,7 @@ _TODO: style unification has been planned around version 4.0.0_
 
 * **use spaces** instead of tabs
 * **use lower-case names** and words separated with underscore for types, functions and objects
-* **use CamelCase names* for template parameters
+* **use CamelCase names** for template parameters
 * all private members should have **underscore suffix**
 * all code and comments should be written in **English**
 
@@ -13,4 +13,6 @@ _TODO: style unification has been planned around version 4.0.0_
 * be consistent
 * prefer good clear self-descriptive names, instead of short cryptic and obscure names
 * prefer explicit expression of your intention over implicit and obscure
-* if in doubt, look at the code in ```src/core```, if still in doubt, look at source code of Boost or C++ Standard Library, and follow their style
+* if in doubt, look at the code in ```src/core```
+  * if still in doubt, look at source code of Boost or C++ Standard Library
+  * if still in doubt, ask on the [mailing lists](https://sourceforge.net/p/soci/mailman/)
