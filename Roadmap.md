@@ -19,6 +19,7 @@ This is a tentative roadmap or wish list with no specific dates attached yet sho
 * [#25](https://github.com/SOCI/soci/issues/25) - Buried headers - install SOCI headers in a dedicated subdirectory ```{includedir}/soci```, similarly to [Boost](http://boost.org) headers.
   * This may be a good opportunity to switch headers extension from ```.h``` to ```.hpp``` and replace ```-``` with ```_``` in all file names.
 * [#51](https://github.com/SOCI/soci/issues/51) - Throw on truncation if no indicator if provided instead of silently ignoring it, virtually guaranteeing bugs in the code.
+* Create backend-specific namespaces and drop backend name prefix from names (i.e. ```odbc_soci_error``` would become ```odbc::soci_error```)
 * Refactor public API to Non-Virtual Interface Idiom (NVI).
 * Documentation:
   * Maintain and host for each release separately (old docs for SOCI 3.x.y, new docs for SOCI 4.0.0, etc.)
