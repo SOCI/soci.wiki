@@ -1,5 +1,7 @@
 This is a tentative roadmap or wish list with no specific dates attached yet shown below. For detailed roadmap discussion and agreed tasks assigned to future releases, refer to the [Issues Milestones](https://github.com/SOCI/soci/issues/milestones).
 
+If you'd like to discuss anything listed below or anything new, you are welcome to do so and post to [SOCI mailing lists](https://sourceforge.net/p/soci/mailman/).
+
 ## Future
 
 * Migration to C++11
