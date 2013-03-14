@@ -68,11 +68,24 @@ For example, one may choose to run MySQL 5.6 (64-bit) on Windows 7 or 8 (64-bit)
 
 # Oracle
 
-What Oracle client interface is used by SOCI?
+## What Oracle client interface is used by SOCI?
 
 The Oracle backend uses [Oracle Call Interface (OCI)](http://www.oracle.com/technetwork/database/features/oci/index.html). OCI implementation is provided as part of [Oracle Database Instant Client](http://www.oracle.com/technetwork/database/features/instant-client/index-100365.html) package available for number of operating systems for free. 
 
 It is worth to check the [Instant Client FAQ](http://www.oracle.com/technetwork/database/features/oci/ic-faq-094177.html), especially to understand role of ```ORACLE_HOME``` environment variable for the Instant Client.
+
+## ORA-22920: row containing the LOB value is not locked
+
+This is not a SOCI issue in specific, but this is how LOBs work!
+You may need to read through Oracle documentation on to learn details.
+
+Here is excerpt from Oracle 11g documentation about error code [ORA-22920](http://docs.oracle.com/cd/B28359_01/server.111/b28278/e19999.htm#sthref6540):
+
+> The row containing the LOB value must be locked before updating the LOB value.
+
+Follwo to chapter on working with LOBS with [Locking a Row Containing a LOB](http://docs.oracle.com/cd/B28359_01/appdev.111/b28393/adlob_working.htm#i1010367) section:
+
+> To lock a row containing a LOB, specify the ```FOR UPDATE``` clause when you select the row. 
 
 # PostgreSQL
 
