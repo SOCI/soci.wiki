@@ -35,7 +35,8 @@ If you'd like to discuss anything listed below or anything new, you are welcome 
   * Critical if we would like to support features like (geometry, raster or point cloud data types) and geometry data available in most DBMS.
 * New unit tests: modular. maintainable  implementation presumably based on one of popular frameworks like big fully-featured (Boost.UTF, googletest) or lightweight ([C++ TUT](http://tut-framework.sourceforge.net/) or [CATCH](https://github.com/philsquared/Catch))
 * Style unification
-  * [ClangFormat](http://clang.llvm.org/docs/ClangFormat.html) could make it easy
+  * [ClangFormat](http://clang.llvm.org/docs/ClangFormat.html) could make it easy.
+
 ## Version 3.2.0 (next)
 
 * [v3.2.0 milestone](https://github.com/SOCI/soci/issues?milestone=3)
