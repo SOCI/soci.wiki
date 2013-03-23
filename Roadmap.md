@@ -33,8 +33,11 @@ If you'd like to discuss anything listed below or anything new, you are welcome 
 * Add NUMERIC/DECIMAL data type support (prototype for ```soci::numeric``` in [mloskot/postgresql](https://github.com/mloskot/workshop/tree/master/postgresql), alternative is [Boost.Multiprecision](http://www.boost.org/libs/multiprecision/))
 * Add BINARY data transfer support
   * Critical if we would like to support features like (geometry, raster or point cloud data types) and geometry data available in most DBMS.
-* New unit tests: modular. maintainable  implementation presumably based on one of popular frameworks like big fully-featured (Boost.UTF, googletest) or lightweight ([C++ TUT](http://tut-framework.sourceforge.net/) or [CATCH](https://github.com/philsquared/Catch))
-* [Alex Ott](https://github.com/alexott)'s article on [Test-driven development and unit testing](http://alexott.net/en/cpp/CppTestingIntro.html) with brief [discussion](http://alexott.net/en/cpp/CppTestingIntro.html#comment-821532900) with Alex on Boost.Test and [Turtle](http://turtle.sourceforge.net/) (Boost-oriented library, might be proposed).
+* **New tests**:
+  * Unit tests with mocking
+  * Integration tests against real databases
+  * Modular maintainable implementationbased on one of popular frameworks like big fully-featured (Boost.UTF, googletest) or lightweight ([C++ TUT](http://tut-framework.sourceforge.net/) or [CATCH](https://github.com/philsquared/Catch))
+  * [Alex Ott](https://github.com/alexott)'s article on [Test-driven development and unit testing](http://alexott.net/en/cpp/CppTestingIntro.html) with brief [discussion](http://alexott.net/en/cpp/CppTestingIntro.html#comment-821532900) with Alex on Boost.Test and [Turtle](http://turtle.sourceforge.net/) (Boost-oriented library, might be proposed).
 * Style unification
   * [ClangFormat](http://clang.llvm.org/docs/ClangFormat.html) could make it easy.
 
