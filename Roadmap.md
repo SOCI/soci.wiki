@@ -9,8 +9,7 @@ If you'd like to discuss anything listed below or anything new, you are welcome 
 * New API for DDL operations to provide unified way to ```CREATE```, ```DROP``` and ```ALTER``` database objects.
 * New backend for Microsoft SQL Server (native, not based on ODBC, see [FreeTDS](http://www.freetds.org))
 * New backend for Sybase (see [FreeTDS](http://www.freetds.org))
-* New backend for DB2.
-  * AFAIR, there is a patch sent while ago to soci-users.
+* ~~New backend for DB2.~~ (already in 3.2).
 * [NoSQL](http://en.wikipedia.org/wiki/NoSQL) support?
   * New backend for [Apache CouchDB](http://couchdb.apache.org/)
 
