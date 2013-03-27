@@ -44,7 +44,7 @@ If you'd like to discuss anything listed below or anything new, you are welcome 
 
 * [v3.2.0 milestone](https://github.com/SOCI/soci/issues?milestone=3)
 
-## Version 3.1.0 (minimal maintenance)
+## Version 3.1.0 (minimal maintenance, preferably none)
 
 * Bug fixes reported to SOCI 3.1.0 and earlier versions will be released with SOCI 3.2.0 or SOCI 4.0.0.
 
