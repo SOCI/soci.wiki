@@ -40,11 +40,11 @@ If you'd like to discuss anything listed below or anything new, you are welcome 
 * Style unification
   * [ClangFormat](http://clang.llvm.org/docs/ClangFormat.html) could make it easy.
 
-## Version 3.2.0 (next)
+## Version 3.2.0 (current)
 
 * [v3.2.0 milestone](https://github.com/SOCI/soci/issues?milestone=3)
 
-## Version 3.1.0 (current)
+## Version 3.1.0 (minimal maintenance)
 
 * Bug fixes reported to SOCI 3.1.0 and earlier versions will be released with SOCI 3.2.0 or SOCI 4.0.0.
 
