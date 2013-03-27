@@ -43,7 +43,6 @@ If you'd like to discuss anything listed below or anything new, you are welcome 
 ## Version 3.2.0 (next)
 
 * [v3.2.0 milestone](https://github.com/SOCI/soci/issues?milestone=3)
-* [#18](https://github.com/SOCI/soci/issues/18) - create v3.2.0-bugfix maintenance branch.
 
 ## Version 3.1.0 (current)
 
