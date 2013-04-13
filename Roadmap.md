@@ -16,7 +16,6 @@ If you'd like to discuss anything listed below or anything new, you are welcome 
 ## Version 4.0.0 (future)
 
 * [v4.0.0 milestone](https://github.com/SOCI/soci/issues?milestone=1)
-* [#18](https://github.com/SOCI/soci/issues/18) - create v4.0.0-bugfix maintenance branch.
 * [#25](https://github.com/SOCI/soci/issues/25) - Buried headers - install SOCI headers in a dedicated subdirectory ```{includedir}/soci```, similarly to [Boost](http://boost.org) headers.
   * This may be a good opportunity to switch headers extension from ```.h``` to ```.hpp``` and replace ```-``` with ```_``` in all file names.
 * Complete support for C++ integer types (see [[RFC1]])
