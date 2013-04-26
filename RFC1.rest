@@ -42,6 +42,7 @@ References
 ----------
 
 * `What is status of integer types support? <http://sourceforge.net/mailarchive/message.php?msg_id=30443672>`_ thread on soci-users
+* ` Integer types support (and type conversion in general <http://article.gmane.org/gmane.comp.db.soci.devel/13>`_ thread on soci-devel
 
 .. _cstdint: http://en.cppreference.com/w/cpp/types/integer
 .. _ml_status: http://sourceforge.net/mailarchive/message.php?msg_id=30443672
