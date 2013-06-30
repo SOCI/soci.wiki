@@ -7,6 +7,7 @@ If you'd like to discuss anything listed below or anything new, you are welcome 
 * Migration to C++11
   * Implies SOCI would be no longer backward compatible with C++03 or previous versions.
 * New API for DDL operations to provide unified way to ```CREATE```, ```DROP``` and ```ALTER``` database objects.
+* New backend for [VoltDB](https://github.com/VoltDB/voltdb)
 * New backend for Microsoft SQL Server (native, not based on ODBC, see [FreeTDS](http://www.freetds.org))
 * New backend for Sybase (see [FreeTDS](http://www.freetds.org))
 * ~~New backend for DB2.~~ (already in 3.2).
