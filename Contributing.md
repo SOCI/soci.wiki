@@ -5,6 +5,7 @@ Requirements:
   * from original implementation at [nvie/gitflow](https://github.com/nvie/gitflow)
   * or forks: [petervanderdoes/gitflow](https://github.com/petervanderdoes/gitflow/) in Shell [htgoebel/gitflow](https://github.com/htgoebel/gitflow/) in Python)
 
+
 1. Fork the repository.  Then, run:
 ```shell
 git clone git@github.com:<username>/soci.git
