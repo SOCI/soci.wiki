@@ -15,7 +15,7 @@ cd soci
 git flow init -d
 ```
 
-1. Create a feature branch:
+1. Create a feature branch (aka topic branch):
 ```shell
 git flow feature start <your feature>
 ```
