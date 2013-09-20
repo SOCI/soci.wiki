@@ -1,9 +1,9 @@
 SOCI development workflow is based on [git-flow branching model](https://github.com/SOCI/soci/issues/18).
 
-Requirements:
-* Install git-flow extensions 
-  * from original implementation at [nvie/gitflow](https://github.com/nvie/gitflow)
-  * or forks: [petervanderdoes/gitflow](https://github.com/petervanderdoes/gitflow/) in Shell [htgoebel/gitflow](https://github.com/htgoebel/gitflow/) in Python)
+1. Requirements:
+  * Install git-flow extensions 
+    * from original implementation at [nvie/gitflow](https://github.com/nvie/gitflow)
+    * or forks: [petervanderdoes/gitflow](https://github.com/petervanderdoes/gitflow/) in Shell [htgoebel/gitflow](https://github.com/htgoebel/gitflow/) in Python)
 
 
 1. Fork the repository.  Then, run:
