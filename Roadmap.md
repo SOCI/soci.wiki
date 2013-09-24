@@ -41,12 +41,9 @@ If you'd like to discuss anything listed below or anything new, you are welcome 
 * Style unification
   * [ClangFormat](http://clang.llvm.org/docs/ClangFormat.html) could make it easy.
 
-
 ## Version 3.x.y (next)
 
 * [3.x.y milestone](https://github.com/SOCI/soci/issues?milestone=7)
-
-https://github.com/SOCI/soci/issues?milestone=7&state=open
 
 ## Version 3.2.2 (current)
 
