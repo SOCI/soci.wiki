@@ -16,3 +16,9 @@ Feel free to add a new item to the list below with name of the **software**, nam
 * [TraDemGen](http://trademgen.sourceforge.net/) - C++ Simulated Travel Demand Generation Library developed at [Amadeus](http://www.amadeus.com/) labs.
 * [YB.ORM](http://code.google.com/p/yb-orm/) - Object-relational mapper tool for C++ developed at Moscow State Open University.
 * [WebAppTools](https://code.google.com/p/webapptools/) - system for vulnerability analysis of web-applications and web-servers developed at [Positive Technologies Research Lab](http://blog.ptsecurity.com/). uses SOCI to access SQLite3 store.
+
+## Related projects
+
+List of interesting projects which are related to SOCI in any way:
+
+* [sqlitepp](https://github.com/pmed/sqlitepp/) with binding variables to SQL queries inspired by SOCI
