@@ -4,6 +4,7 @@ Feel free to add a new item to the list below with name of the **software**, nam
 
 ## Who uses SOCI?
 
+* [Ceemple IDE](http://www.ceemple.com/libraries/soci-database-access/) - an innovative solution enabling rapid C++ based technical computing. It features the productivity of MATLAB and Python, combined with the performance and integration of standard C++.
 * [Boost.Geometry](http://www.boost.org/libs/geometry/) - examples on storing geometry data in PostgreSQL+[PostGIS](http://postgis.org/) database.
 * [CERN](http://www.inspirel.com/users.html) - _"CERN is also a user of the SOCI library, which serves as a database access layer in some of the control system components."_ - Maciej Sobczak (original authors of SOCI) at [Inspirel] (http://www.inspirel.com/users.html).
 * [Gearbox](https://github.com/yahoo/gearbox) - framework for building scalable asynchronous REST services, by [Cory Bennett](https://github.com/coryb) at Yahoo!
