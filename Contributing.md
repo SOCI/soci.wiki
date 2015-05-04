@@ -1,32 +1,17 @@
-SOCI development workflow is based on [git-flow branching model](https://github.com/SOCI/soci/issues/18).
+Simply, [fork a repo](https://help.github.com/articles/fork-a-repo/), namely [SOCI/soci](https://github.com/SOCI/soci/), create a topic branch off of the [master](https://github.com/SOCI/soci/tree/master), 
+and follow the [GitHub flow](https://guides.github.com/introduction/flow/).
 
-1. Requirements:
-  * Install git-flow extensions 
-    * from original implementation at [nvie/gitflow](https://github.com/nvie/gitflow)
-    * or forks: [petervanderdoes/gitflow](https://github.com/petervanderdoes/gitflow/) in Shell [htgoebel/gitflow](https://github.com/htgoebel/gitflow/) in Python)
+## Branches
 
+Note, SOCI has dropped the [git-flow branching model](https://github.com/SOCI/soci/issues/305).
 
-1. Fork the repository.  Then, run:
-```shell
-git clone git@github.com:<username>/soci.git
-cd soci
-```
-1. Enable your clone with the git-flow:
-```shell
-git flow init -d
-```
+### master
 
-1. Create a feature branch (aka topic branch):
-```shell
-git flow feature start <your feature>
-```
-**Please remember:**
-  * All new work (new features, non-emergency bug fixes) must be done in a new feature branch.
-  * Give your feature branches sensible names. If you’re working on a ticket, use the ticket number as the feature branch name (e.g. ```feature/issue-1234```).
+The [master](https://github.com/SOCI/soci/tree/master) branch is where the mainline development occurs.
+It is going to be released as [SOCI 4.0.0](https://github.com/SOCI/soci/milestones/4.0.0).
 
-1. Then, do work and commit your changes.
-```shell
-git flow feature publish <your feature>
-```
+### release/3.2
 
-1. When done, open a pull request to your feature branch.
+The [release/3.2](https://github.com/SOCI/soci/tree/release/3.2) is SOCI 3.2 maintenance branch based on the latest fixed release of [SOCI 3.2.3](https://github.com/SOCI/soci/tree/3.2.3). The branch may accept accept **bug fixes only**.
+
+There is no plan for fixed release of next [SOCI 3.2.4](https://github.com/SOCI/soci/milestones/3.2.4). Instead, SOCI 3.2 has switched to rolling release with updates available directly from the [release/3.2](https://github.com/SOCI/soci/tree/release/3.2) branch in the repository.
