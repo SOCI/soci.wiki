@@ -1,6 +1,6 @@
 Note, SOCI has dropped the [git-flow branching model](https://github.com/SOCI/soci/issues/305).
 
-See also [Contributing|Contributing] page.
+See also [[Contributing]] page.
 
 ## master
 
