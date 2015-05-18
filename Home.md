@@ -11,6 +11,7 @@ This wiki is used to store content may frequently change and as a documentation 
 
 ## Development
 
+* [[Branches]] - description of branches used in SOCI development
 * [[Contributing]] - quick guide on how to help in SOCI development
 * [[Roadmap]] - the right place to put your ideas and wishes for next SOCI releases
 * [[Style]] - a few words about coding style and guidelines
