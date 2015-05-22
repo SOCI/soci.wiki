@@ -32,6 +32,11 @@ If you'd like to discuss anything listed below or anything new, you are welcome 
 * Style unification
   * [ClangFormat](http://clang.llvm.org/docs/ClangFormat.html) could make it easy.
 
+## Version 3.2.4 (next, no release planned)
+
+* See [Branches] for details on [release/3.2](https://github.com/SOCI/soci/tree/release/3.2) maintenance
+* [3.2.4 milestone](https://github.com/SOCI/soci/milestones/3.2.4)
+
 ## Version 3.2.3 (current)
 
 * [3.2.3 milestone](https://github.com/SOCI/soci/milestones/3.2.3)
