@@ -18,26 +18,16 @@ If you'd like to discuss anything listed below or anything new, you are welcome 
 ## Version 4.0.0 (future)
 
 * [v4.0.0 milestone](https://github.com/SOCI/soci/milestones/4.0.0)
-* ~~[#25](https://github.com/SOCI/soci/issues/25) - Buried headers - install SOCI headers in a dedicated subdirectory ```{includedir}/soci```, similarly to [Boost](http://boost.org) headers.
-  * This may be a good opportunity to switch headers extension from ```.h``` to ```.hpp``` and replace ```-``` with ```_``` in all file names.~~
+* Rename headers from ```.h``` to ```.hpp``` and replace ```-``` with ```_``` in all file names.
 * Complete support for C++ integer types (see [[RFC1]])
-* [#51](https://github.com/SOCI/soci/issues/51) - Throw on truncation if no indicator if provided instead of silently ignoring it, virtually guaranteeing bugs in the code.
 * Create backend-specific namespaces and drop backend name prefix from names (i.e. ```odbc_soci_error``` would become ```odbc::soci_error```)
 * Refactor public API to Non-Virtual Interface Idiom (NVI).
-* Documentation:
-  * Maintain and host for each release separately (old docs for SOCI 3.x.y, new docs for SOCI 4.0.0, etc.)
-  * Use simple unobtrusive plain-text format: Markdown, reStructured-Text, [Boost QuickBook](www.boost.org/tools/quickbook/index.html).
-  * Generate end-user documentation in various HTML and other formats: [Sphinx](http://sphinx-doc.org/) or [Boost QuickBook](www.boost.org/tools/quickbook/index.html)
-  * The LLVM thread on [Moving to Sphinx for LLVM and friends documentation](http://lists.cs.uiuc.edu/pipermail/llvmdev/2010-August/thread.html) gives very good insights on QuickBook vs Sphinx, and why it's worth to make producing docs easy!
-  * [cldoc](jessevdk.github.io/cldoc/) is an interesting alternative to Sphinx
+* Documentation in Markdown with [Sphinx](http://sphinx-doc.org/) (or [cldoc](jessevdk.github.io/cldoc/))
 * Add BOOLEAN data type support.
 * Add NUMERIC/DECIMAL data type support (prototype for ```soci::numeric``` in [mloskot/postgresql](https://github.com/mloskot/workshop/tree/master/postgresql), alternative is [Boost.Multiprecision](http://www.boost.org/libs/multiprecision/))
 * Add BINARY data transfer support
   * Critical if we would like to support features like (geometry, raster or point cloud data types) and geometry data available in most DBMS.
-* **New tests**:
-  * Unit tests with mocking
-  * Integration tests against real databases
-  * ~~Modular maintainable implementationbased on one of popular frameworks like big fully-featured (Boost.UTF, googletest) or lightweight ([C++ TUT](http://tut-framework.sourceforge.net/) or [CATCH](https://github.com/philsquared/Catch))~~ (done in #298)
+* Add Unit Tests with mocking
   * [Alex Ott](https://github.com/alexott)'s article on [Test-driven development and unit testing](http://alexott.net/en/cpp/CppTestingIntro.html) with brief [discussion](http://alexott.net/en/cpp/CppTestingIntro.html#comment-821532900) with Alex on Boost.Test and [Turtle](http://turtle.sourceforge.net/) (Boost-oriented library, might be proposed).
 * Style unification
   * [ClangFormat](http://clang.llvm.org/docs/ClangFormat.html) could make it easy.
