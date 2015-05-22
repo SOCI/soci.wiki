@@ -22,7 +22,7 @@ If you'd like to discuss anything listed below or anything new, you are welcome 
 * Complete support for C++ integer types (see [[RFC1]])
 * Create backend-specific namespaces and drop backend name prefix from names (i.e. ```odbc_soci_error``` would become ```odbc::soci_error```)
 * Refactor public API to Non-Virtual Interface Idiom (NVI).
-* Documentation in Markdown with [Sphinx](http://sphinx-doc.org/) (or [cldoc](jessevdk.github.io/cldoc/))
+* #332 Documentation in Markdown with [Sphinx](http://sphinx-doc.org/) (or [cldoc](jessevdk.github.io/cldoc/))
 * Add BOOLEAN data type support.
 * Add NUMERIC/DECIMAL data type support (prototype for ```soci::numeric``` in [mloskot/postgresql](https://github.com/mloskot/workshop/tree/master/postgresql), alternative is [Boost.Multiprecision](http://www.boost.org/libs/multiprecision/))
 * Add BINARY data transfer support
