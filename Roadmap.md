@@ -11,6 +11,7 @@ If you'd like to discuss anything listed below or anything new, you are welcome 
 * New backend for Microsoft SQL Server (native, not based on ODBC, see [FreeTDS](http://www.freetds.org))
 * New backend for Sybase (see [FreeTDS](http://www.freetds.org))
 * ~~New backend for DB2.~~ (already in 3.2).
+* Neo4j + Cipher support?
 * [NoSQL](http://en.wikipedia.org/wiki/NoSQL) support?
   * New backend for [Apache CouchDB](http://couchdb.apache.org/)
 
