@@ -5,4 +5,4 @@ See [[Branches]] page.
 
 ## The smaller the PR, the better!
 
-Please, do not mix unrelated commits in a single pull request. Keep pull request focused, so they are easy to review and merge.
+Please, do not mix unrelated commits in a single pull request. Keep each pull request focused on single topic/fix/feature, so they are easy to review and merge.
