@@ -5,7 +5,7 @@ This wiki is used to store content may frequently change and as a documentation 
 ## General
 
 * [[FAQ]] - SOCI Frequently Asked Questions
-* [[Uses]] - Who's using SOCI?
+* [[Users]] - Who's using SOCI?
 * [[Support]] - Where to ask for help about SOCI?
 
 
