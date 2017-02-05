@@ -16,7 +16,7 @@ The current list of supported database backends included in officially released 
 
 ## Who uses SOCI?
 
-See [[Uses]] page.
+See [[Users]] page.
 
 ## What compilers are supported?
 
