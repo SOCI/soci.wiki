@@ -83,7 +83,7 @@ Here is excerpt from Oracle 11g documentation about error code [ORA-22920](http:
 
 > The row containing the LOB value must be locked before updating the LOB value.
 
-Follwo to chapter on working with LOBS with [Locking a Row Containing a LOB](http://docs.oracle.com/cd/B28359_01/appdev.111/b28393/adlob_working.htm#i1010367) section:
+Follow to chapter on working with LOBS with [Locking a Row Containing a LOB](http://docs.oracle.com/cd/B28359_01/appdev.111/b28393/adlob_working.htm#i1010367) section:
 
 > To lock a row containing a LOB, specify the ```FOR UPDATE``` clause when you select the row. 
 
@@ -108,7 +108,7 @@ server_version get_postgresql_version(soci::session& sql)
 }
 ```
 
-It makes it versy easy to check the version:
+It makes it very easy to check the version:
 
 ```
 soci::session sql(backEnd, connectString);
