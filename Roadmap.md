@@ -15,17 +15,17 @@ If you'd like to discuss anything listed below or anything new, you are welcome 
 * Neo4j + Cipher support?
 * [NoSQL](http://en.wikipedia.org/wiki/NoSQL) support?
   * New backend for [Apache CouchDB](http://couchdb.apache.org/)
-
-## Version 4.0.0 (future)
-
-* [v4.0.0 milestone](https://github.com/SOCI/soci/milestones/4.0.0)
 * Rename headers from ```.h``` to ```.hpp``` and replace ```-``` with ```_``` in all file names.
 * Complete support for C++ integer types (see [[RFC1]])
 * Create backend-specific namespaces and drop backend name prefix from names (i.e. ```odbc_soci_error``` would become ```odbc::soci_error```)
 * Refactor public API to Non-Virtual Interface Idiom (NVI).
-* [#332](https://github.com/SOCI/soci/issues/332) Documentation in Markdown with [Sphinx](http://sphinx-doc.org/) (or [cldoc](jessevdk.github.io/cldoc/))
 * Add BOOLEAN data type support.
 * Add NUMERIC/DECIMAL data type support (prototype for ```soci::numeric``` in [mloskot/postgresql](https://github.com/mloskot/workshop/tree/master/postgresql), alternative is [Boost.Multiprecision](http://www.boost.org/libs/multiprecision/))
+
+## Version 4.0.0
+
+* [v4.0.0 milestone](https://github.com/SOCI/soci/milestones/4.0.0)
+* [#332](https://github.com/SOCI/soci/issues/332) Documentation in Markdown with [Sphinx](http://sphinx-doc.org/) (or [cldoc](jessevdk.github.io/cldoc/))
 * Add BINARY data transfer support
   * Critical if we would like to support features like (geometry, raster or point cloud data types) and geometry data available in most DBMS.
 * Add Unit Tests with mocking
